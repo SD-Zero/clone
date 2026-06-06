@@ -1,0 +1,5 @@
+git clone --bare https://github.com/sd-zero/Griffin-Previewer.git
+cd OLD-REPOSITORY.git
+git push --mirror https://github.com/sd-zero/clone.git
+cd ..
+rm -rf Griffin-Previewer.git
